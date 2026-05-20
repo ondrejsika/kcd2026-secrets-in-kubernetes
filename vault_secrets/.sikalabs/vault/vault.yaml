@@ -1,0 +1,8 @@
+Meta:
+  SchemaVersion: 1
+VaultAddr: http://127.0.0.1:8200
+RequiredSecrets:
+  - path: secret/kubernetes/minikube/postgres
+    data:
+      - name: POSTGRES_PASSWORD
+        passwordGenerator: {}
