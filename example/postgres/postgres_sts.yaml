@@ -18,7 +18,7 @@ spec:
             - name: POSTGRES_PASSWORD
               valueFrom:
                 secretKeyRef:
-                  name: postgres
+                  name: postgres-env
                   key: POSTGRES_PASSWORD
           ports:
             - containerPort: 5432
