@@ -20,7 +20,7 @@ spec:
             - name: BACKEND
               value: postgres
             - name: POSTGRES_HOST
-              value: postgres
+              value: postgres.postgres
             # env from vault
             - name: VAULT_ENV_SECRET_PATH
               value: secret/data/kubernetes/minikube/postgres
