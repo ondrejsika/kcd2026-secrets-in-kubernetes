@@ -1,5 +1,9 @@
 # kcd2026-secrets-in-kubernetes
 
+## Slides
+
+<https://docs.google.com/presentation/d/1KowObrgwG6lVClSaIt-gOB-5NKUwm27LO1F56bs8hmg/edit>
+
 ## Setup cluster
 
 ```
